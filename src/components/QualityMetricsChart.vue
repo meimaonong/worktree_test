@@ -11,6 +11,7 @@ import {
   MarkLineComponent
 } from 'echarts/components';
 import VChart from 'vue-echarts';
+import ChartCard from './ChartCard.vue';
 import type { QualityMetrics } from '../types';
 
 use([

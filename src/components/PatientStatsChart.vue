@@ -11,6 +11,7 @@ import {
   DataZoomComponent
 } from 'echarts/components';
 import VChart from 'vue-echarts';
+import ChartCard from './ChartCard.vue';
 import type { PatientStats } from '../types';
 import { generateDates } from '../data/mockData';
 

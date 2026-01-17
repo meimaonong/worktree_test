@@ -10,6 +10,7 @@ import {
   GridComponent
 } from 'echarts/components';
 import VChart from 'vue-echarts';
+import ChartCard from './ChartCard.vue';
 import type { FinanceMetrics } from '../types';
 import { generateMonths } from '../data/mockData';
 
